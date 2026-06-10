@@ -1,10 +1,13 @@
+// AI Disclosure: This code was developed with assistance from DeepSeek (Des)
+// Role: Planning, code structure review, and debugging support.
+
 import { useState } from "react"
 import { Message } from "./components/Messages";
 
 const App = () => {
     // This is an array of strings (NOT a function)
     const messages = ["Argentina", "Bolivia", "Colombia"];
-    const [inputValue, setinputvalue] = userState("") // New
+    const [inputValue, setInputValue] = useState("") // New
 
     return (
         <>
